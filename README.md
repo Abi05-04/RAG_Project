@@ -43,7 +43,7 @@ LLM (GPT-2)
 Final Answer
 # 📂 Project Structure
 Bash
-# RAGPROJECT
+# RAGproject
 │
 ├── app.py                # Main Streamlit application
 ├── paracetamol.pdf       # Sample document
@@ -52,13 +52,16 @@ Bash
 # ⚙️ Installation
 1.Clone the repository:
 Bash
-git clone https://github.com/your-username/RAGPROJECT.git
+git clone https://github.com/RAGproject/RAGproject.git
+
 2.Navigate to the project folder:
 Bash
-cd RAGPROJECT
+cd RAGproject
+
 3.Create virtual environment (recommended):
 Bash
 python -m venv venv
+
 4.Activate environment:
 Bash
 # Windows
@@ -66,12 +69,15 @@ venv\Scripts\activate
 
 # Mac/Linux
 source venv/bin/activate
+
 5.Install dependencies:
 Bash
 pip install -r requirements.txt
+
 # ▶️ Run the Application
 Bash
 streamlit run app.py
+
 # 🧪 Example Usage
 1.Upload paracetamol.pdf
 2.Ask questions like:
@@ -82,12 +88,14 @@ streamlit run app.py
   ✅ Generated answer
   📚 Retrieved chunks
   📊 Similarity scores
+  
 # 📈 Future Enhancements
 Multi-document support
 Advanced LLM integration (LLaMA, Mistral)
 Cloud deployment
 Chat-based interface
 Performance optimization
+
 # 👩‍💻 Author
 # Abinaya Duraisamy
 # ⭐ Acknowledgements
