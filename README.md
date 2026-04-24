@@ -98,8 +98,9 @@ Performance optimization
 
 # 👩‍💻 Author
 # Abinaya Duraisamy
+# Abinayaduraisamy Github link =https://github.com/Abi05-04
 # ⭐ Acknowledgements
-  LangChain
-  HuggingFace
-  FAISS
-  Streamlit
+  LangChain,
+  HuggingFace,
+  FAISS,
+  Streamlit.
