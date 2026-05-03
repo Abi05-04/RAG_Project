@@ -96,6 +96,11 @@ Cloud deployment
 Chat-based interface
 Performance optimization
 
+# Screenshots
+<img width="1920" height="1080" alt="Screenshot (148)" src="https://github.com/user-attachments/assets/f49c4f98-2de8-4e45-8df1-c9dde6ac71b0" />
+<img width="1920" height="1080" alt="Screenshot (149)" src="https://github.com/user-attachments/assets/5bc6c14a-d4f9-4ead-90f3-38d19e23f56c" />
+
+
 # 👩‍💻 Author
 # Abinaya Duraisamy
 # Abinayaduraisamy Github link =https://github.com/Abi05-04
